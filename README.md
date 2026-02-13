@@ -24,20 +24,6 @@ O sistema também:
 
 ---
 
-## 🖥️ Demonstração
-
-Coloque aqui um GIF do seu programa rodando 👇
-
-```md
-![Demonstração](./demo.gif)
-Para gravar um GIF você pode usar:
-
-🎥 ScreenToGif
-
-🎥 OBS Studio
-
-🎥 Xbox Game Bar (Win + G)
-
 🛠️ Tecnologias usadas
 Python 3
 
